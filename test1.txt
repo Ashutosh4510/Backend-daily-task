@@ -1,0 +1,3 @@
+This is the source file for testing file operations.
+You can add any content here.
+This file will be copied and manipulated by the Node.js script.
